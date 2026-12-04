@@ -1,8 +1,8 @@
 # Template for Casks/assetracker.rb in inhzus/homebrew-tap. The release workflow fills in
 # version and sha256 and pushes it there.
 cask "assetracker" do
-  version "0.1.0"
-  sha256 "8517da4eecb4632f7379dcec4d4839224c97820c23b26bddeabfa5399beb605b"
+  version "0.2.0"
+  sha256 "13a91ce4f2d8e364fbb4c525d6dd0144900a9ea9f159a30e02c4209558d9d4f2"
 
   url "https://github.com/inhzus/assetracker/releases/download/v#{version}/Assetracker-#{version}.zip"
   name "Assetracker"
