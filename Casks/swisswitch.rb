@@ -1,8 +1,8 @@
 # Template for Casks/swisswitch.rb in inhzus/homebrew-tap. The release workflow fills in
 # version and sha256 and pushes it there.
 cask "swisswitch" do
-  version "0.2.0"
-  sha256 "bb1600610b21bf471275f2da035bc69d69595666fede14e7ba20d2dbe08526f4"
+  version "0.2.1"
+  sha256 "4993a9f0bc576b65950a9640bed7fa58a8efc3ea17e16983cc4ffc4a03b34103"
 
   url "https://github.com/inhzus/swisswitch/releases/download/v#{version}/Swisswitch-#{version}.zip"
   name "Swisswitch"
