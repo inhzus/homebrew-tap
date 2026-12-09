@@ -1,8 +1,8 @@
 # Template for Casks/swiftcast.rb in inhzus/homebrew-tap. The release workflow fills in
 # version and sha256 and pushes it there.
 cask "swiftcast" do
-  version "0.9.1"
-  sha256 "fcf7b48fc5e4e44d07836e4a9106586218fa1b6d3e32b62f65453b66bccef473"
+  version "0.10.0"
+  sha256 "6cb631b923f53e5ce341c8f1f64349c09e21769d28c7dd2b874f7984356fb59b"
 
   url "https://github.com/inhzus/swiftcast/releases/download/v#{version}/SwiftCast-#{version}.zip"
   name "SwiftCast"
