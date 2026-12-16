@@ -1,8 +1,8 @@
 # Template for Casks/swiftcast.rb in inhzus/homebrew-tap. The release workflow fills in
 # version and sha256 and pushes it there.
 cask "swiftcast" do
-  version "0.12.0"
-  sha256 "9a446815f631882c23b226525724d49caca78a8c0af4b0307890fbb05820d60e"
+  version "0.13.1"
+  sha256 "e9654f4b7b5a0cd21a2107d158ac6c6c1b9636f47a3c10ae3f9bc85b645c443e"
 
   url "https://github.com/inhzus/swiftcast/releases/download/v#{version}/SwiftCast-#{version}.zip"
   name "SwiftCast"
@@ -13,14 +13,6 @@ cask "swiftcast" do
   depends_on macos: :tahoe
 
   app "SwiftCast.app"
-
-  # Builds are ad-hoc signed, not notarized, so Gatekeeper would block the first launch.
-  # Remove this once releases are notarized.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/SwiftCast.app"],
-        writable_paths: ["{{appdir}}/SwiftCast.app"]
-  end
 
   uninstall quit: "io.zunish.swiftcast"
 
